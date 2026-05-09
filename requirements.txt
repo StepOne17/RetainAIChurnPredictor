@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+joblib
+shap
+matplotlib
+seaborn
+sqlalchemy
+psycopg2-binary
+xgboost
+scikit-learn
+google-generativeai
+python-dotenv
+imbalanced-learn
